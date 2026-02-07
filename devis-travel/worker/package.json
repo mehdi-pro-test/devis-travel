@@ -1,0 +1,23 @@
+{
+  "name": "devis-worker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/worker.js",
+    "dev": "nodemon src/worker.ts"
+  },
+  "dependencies": {
+    "bullmq": "^5.7.7",
+    "dotenv": "^16.4.5",
+    "ioredis": "^5.4.1",
+    "pg": "^8.12.0",
+    "pino": "^9.3.1",
+    "playwright": "^1.45.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "nodemon": "^3.0.3",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Demande de devis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Demande de devis</h1>
+    <form id="quoteForm">
+      <label>Destination de départ</label>
+      <input list="airports" id="origin" required placeholder="Ex: Dubai - DXB" />
+
+      <label>Destination d’arrivée</label>
+      <input list="airports" id="destination" required placeholder="Ex: Amsterdam - AMS" />
+
+      <datalist id="airports">
+        <option value="Dubai - DXB">DXB</option>
+        <option value="Paris - CDG">CDG</option>
+        <option value="Amsterdam - AMS">AMS</option>
+        <option value="Doha - DOH">DOH</option>
+        <option value="London - LHR">LHR</option>
+      </datalist>
+
+      <label>Date de départ</label>
+      <input type="date" id="departureDate" required />
+
+      <label>Date d’arrivée</label>
+      <input type="date" id="arrivalDate" required />
+
+      <label>Classe</label>
+      <div class="classes">
+        <label><input type="checkbox" name="class" value="business" /> Business</label>
+        <label><input type="checkbox" name="class" value="first" /> First</label>
+      </div>
+
+      <button type="submit">Confirmer le devis</button>
+    </form>
+
+    <pre id="status"></pre>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

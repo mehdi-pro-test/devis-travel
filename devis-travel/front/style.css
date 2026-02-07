@@ -1,0 +1,8 @@
+body { font-family: system-ui, Arial; background: #f7f7fb; margin: 0; }
+main { max-width: 720px; margin: 2rem auto; background: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.05); }
+label { display:block; margin-top: 1rem; font-weight: 600; }
+input, button { width: 100%; padding: .7rem .8rem; font-size: 1rem; }
+button { margin-top: 1rem; background: #4f46e5; color: white; border: 0; border-radius: 8px; cursor: pointer; }
+button:hover { background: #4338ca; }
+.classes { display:flex; gap:1rem; margin-top:.5rem; }
+#status { background:#0f172a; color:#e2e8f0; padding:1rem; border-radius:8px; margin-top:1rem; min-height:2rem; }

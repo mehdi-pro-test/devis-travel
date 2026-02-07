@@ -1,0 +1,55 @@
+{
+  "info": {
+    "name": "devis-travel API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create quote",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/quotes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "quotes"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"origin\": \"DXB\", \"destination\": \"AMS\", \"departureDate\": \"2026-05-10\", \"arrivalDate\": \"2026-05-20\", \"classes\": [\"business\"]}"
+        }
+      }
+    },
+    {
+      "name": "Get quote (replace :id)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/quotes/:id",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "quotes",
+            ":id"
+          ]
+        }
+      }
+    }
+  ]
+}
